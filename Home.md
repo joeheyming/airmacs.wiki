@@ -1,1 +1,1 @@
-Welcome to the airmacs wiki!
+Welcome to the [[AirMacs]] wiki!
